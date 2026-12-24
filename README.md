@@ -251,7 +251,7 @@ Este passo é opcional. Ele mostra se o arquivo que você baixou é igual ao pub
 2. Cole a linha abaixo, com o nome do seu arquivo, e aperte Enter:
 
    ```powershell
-   Get-FileHash .\Lyon-Files-0.8.3-instalador.exe
+   Get-FileHash .\Lyon-Files-0.8.4-instalador.exe
    ```
 
 3. Abra o arquivo `.sha256` com o Bloco de Notas. O código comprido deve ser igual ao que apareceu, sem contar maiúsculas e minúsculas.
