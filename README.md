@@ -6,7 +6,7 @@ Aqui ficam os instaladores de três programas gratuitos para Windows, feitos por
 | --- | --- |
 | **Lyon Files** | Ver, abrir e organizar os seus arquivos e pastas. Faz o que o Explorador de Arquivos do Windows faz, com outro visual. Também abre e cria arquivos compactados, como `.zip`. |
 | **Lyon Notes** | Escrever e ler textos, anotações e código. Parecido com o Bloco de Notas, com abas e recuperação do que você não salvou. |
-| **Lyon Sland** | Uma pequena faixa no topo da tela com o Lyon, um mascote de dois olhos. Mostra a música, o clima, o calendário e avisos. |
+| **Lyon Sland** | Põe no topo da tela uma pequena faixa, a **ilha**, onde mora o Lyon, um mascote de dois olhos. Também troca a barra de tarefas e o menu Iniciar por versões próprias. |
 
 Se você nunca instalou um programa fora da loja do Windows, siga os passos abaixo na ordem.
 
@@ -14,6 +14,8 @@ Se você nunca instalou um programa fora da loja do Windows, siga os passos abai
 
 - **Windows 10 ou 11 de 64 bits.** Para conferir: aperte a tecla Windows, digite `Sobre o seu PC` e aperte Enter. Em *Tipo de sistema* deve aparecer *64 bits*. Os programas são usados e testados no Windows 10; no Windows 11 eles ainda não foram testados.
 - **Microsoft Edge WebView2.** É uma peça da Microsoft que quase todo computador já tem. Se faltar no seu, o instalador avisa.
+
+- **Espaço livre:** cerca de 500 MB para o Lyon Sland. Os outros dois ocupam bem menos.
 
 Não é preciso criar conta, pagar nem ser administrador do computador.
 
@@ -39,7 +41,7 @@ Os passos são os mesmos para os três.
 
 1. Abra a pasta Downloads e dê dois cliques no arquivo.
 2. Pode aparecer uma tela azul com **O Windows protegeu o computador**. Ela aparece porque estes programas não têm uma assinatura digital, que é paga. Clique em **Mais informações** e depois em **Executar assim mesmo**. Faça isso só com arquivos baixados desta página.
-3. Clique em **Próximo**, escolha se quer um atalho na área de trabalho e clique em **Instalar**.
+3. Clique em **Próximo**, escolha se quer um atalho na área de trabalho e clique em **Instalar**. O Lyon Sland pergunta também se deve **iniciar com o Windows**: marque se quiser que ele apareça toda vez que você ligar o computador.
 4. No fim, deixe marcada a opção de abrir o programa e clique em **Concluir**.
 
 Depois, para abrir de novo, aperte a tecla Windows e digite o nome do programa.
@@ -94,24 +96,101 @@ Arquivos `.md` (Markdown, um jeito simples de marcar títulos e listas num texto
 
 ## Lyon Sland: a ilha no topo da tela
 
-A versão que está aqui é a **1.0.23, antiga**. Ela tem só a ilha, algumas saudações usam o nome do autor e o clima é só da cidade dele. Uma versão bem maior, com uma barra de programas e uma tela inicial próprias, está em preparo e será publicada nesta página.
+![A ilha do Lyon fechada, com uma música tocando, e aberta na aba Início](imagens/lyon-sland.png)
 
-Se quiser experimentar a de agora:
+Este guia vale da versão **1.0.103** em diante.
 
-1. Instale e abra. Leia os termos, marque que aceita e clique em **Abrir a ilha**.
-2. Clique nos olhos do Lyon, no topo da tela, para abrir e fechar a ilha.
-3. Para mudar as opções ou fechar, clique com o botão direito no ícone do Lyon, perto do relógio.
+| Parte | O que é |
+| --- | --- |
+| **Ilha** | A faixa no topo da tela. Mostra a música que está tocando, o clima, o calendário, o uso do computador, avisos e um lugar para guardar arquivos por um instante. O Lyon reage ao que acontece. |
+| **Dock** | A fileira de ícones embaixo, no lugar da barra de tarefas. Mostra os programas abertos e os que você fixou. |
+| **Tela inicial** | Abre com a tecla Windows, no lugar do menu Iniciar. Procura programas, arquivos, configurações, contas e sites. |
+| **Configurações rápidas** | Abrem com Windows + A: rede, volume, brilho, tema, energia e as notificações. |
+| **Encaixe** | Opcional. Organiza as janelas lado a lado sozinho, sem uma cobrir a outra. |
+| **Aura** | Opcional. Desenha uma borda colorida em volta da janela que você está usando. |
+| **Wallpapers** | Opcional. Troca o fundo da tela com Windows + W. Precisa do Wallpaper Engine, um programa pago da Steam. |
+| **Agentes** | Opcional. Para quem programa com Claude Code, Codex, Copilot ou Antigravity: a ilha mostra quando eles terminam ou pedem permissão. |
 
-Quando a versão nova sair, o Lyon avisa na própria ilha.
+### A primeira vez que você abre
+
+1. Leia os termos, marque **Li e aceito os termos de uso pessoal** e clique em **Continuar**.
+2. Na etapa **Você**, diga como o Lyon pode chamar você, o seu aniversário e a sua cidade. Para a cidade, comece a digitar e escolha na lista. Tudo é opcional, e dá para preencher depois.
+3. Escolha se quer os sons e se prefere menos animação.
+4. Clique em **Abrir a ilha**.
+
+O Lyon aparece no topo da tela e quatro balões mostram o básico. **A barra de tarefas do Windows some e a dock entra no lugar dela.** Isso é o esperado: ao fechar o Lyon, a barra volta.
+
+### Os três gestos principais
+
+- **Clique nos olhos do Lyon** para abrir ou fechar a ilha. Com ela aberta, gire a roda do mouse para trocar de aba.
+- **Aperte a tecla Windows** para abrir a tela inicial. Digite o que procura e aperte Enter.
+- **Clique no ícone do Lyon perto do relógio** e escolha **Preferências** para mudar qualquer coisa. O ícone fica na seta da dock, junto dos outros ícones pequenos.
+
+### Fixar programas na dock
+
+A dock começa só com o que está aberto. Para fixar um programa, use o Lyon Files: ache o programa ou o atalho dele, clique com o botão direito e escolha **Fixar na dock do Lyon**. Arraste os ícones para mudar a ordem. Para tirar, use **Tirar da dock do Lyon** no mesmo menu.
+
+### Deixar do seu jeito
+
+Tudo fica em **Preferências**.
+
+| Quero | Onde |
+| --- | --- |
+| Que o Lyon abra junto com o Windows | Visão geral › **Iniciar com o Windows** |
+| Desligar os sons ou diminuir as animações | Visão geral |
+| Mudar o nome, o aniversário ou a cidade do clima | Você |
+| Trocar a roupa do Lyon | Mascote |
+| Desligar as cenas das datas, a neve ou os fundos das estações | Datas e estações |
+| **Ter de volta a barra de tarefas do Windows** | Tela e atalhos › Dock |
+| **Ter de volta o menu Iniciar**, o Windows + A ou a caixa de volume do Windows | Tela e atalhos › Tela inicial |
+| Ligar as janelas lado a lado ou a borda colorida | Encaixe e Aura |
+| Ver as letras das músicas | Música e letras |
+| Ligar ou desligar os avisos do WhatsApp na ilha | WhatsApp |
+| Ligar o Claude Code, o Codex, o Copilot, o Antigravity ou o VS Code | Agentes › **Conectar** |
+
+### Teclas do Lyon Sland
+
+| Teclas | O que fazem |
+| --- | --- |
+| Windows | Abre e fecha a tela inicial |
+| Windows + A | Configurações rápidas e notificações |
+| Windows + W | Wallpapers |
+| Windows + E | Lyon Files, se ele estiver fixado na dock |
+| Windows + Alt + L | Abre e fecha a ilha |
+| Windows + Alt + F | Abre a Prateleira, onde se guardam arquivos |
+| Windows + Alt + P | Começa ou pausa 25 minutos de foco |
+
+Com o **Encaixe** ligado, estas também funcionam:
+
+| Teclas | O que fazem |
+| --- | --- |
+| Alt + setas | Vai para a janela daquele lado |
+| Alt + Shift + setas | Leva a janela para aquele lado |
+| Ctrl + Alt + setas | Muda o tamanho da janela |
+| Alt + 1 a 9 | Vai para outra área de trabalho |
+| Alt + Shift + 1 a 9 | Leva a janela para outra área |
+| Alt + F | Tela cheia, ida e volta |
+| Alt + Shift + Espaço | Solta a janela do Encaixe |
+| Alt + T | Encaixa de novo |
+| Alt + Shift + Q | Fecha a janela |
+| Alt + Shift + P | Pausa ou volta o Encaixe inteiro |
+
+### Datas do ano
+
+Em doze datas, e também no Natal e no Ano-Novo, a ilha mostra uma cena curta, com som.
+
+![As cenas que a ilha mostra em doze datas do ano](imagens/lyon-sland-datas.png)
 
 ## Atualizar
 
 - **Lyon Files e Lyon Notes:** baixe o instalador mais novo e instale por cima. Os seus favoritos e as suas notas continuam lá.
-- **Lyon Sland:** ele procura versões novas sozinho.
+- **Lyon Sland:** ele procura versões novas sozinho e avisa na ilha um dia depois de elas saírem. Para ver na hora: **Preferências › Atualizações › Procurar agora**. As suas preferências continuam.
 
 ## Desinstalar
 
 Aperte a tecla Windows, digite `Adicionar ou remover programas` e aperte Enter. Ache o programa na lista, clique nele e em **Desinstalar**. Os seus arquivos não são apagados.
+
+No Lyon Sland, feche antes pelo ícone dele perto do relógio, em **Fechar Lyon Sland**, para a barra de tarefas voltar.
 
 ## Quando algo não funciona
 
@@ -121,12 +200,24 @@ Aperte a tecla Windows, digite `Adicionar ou remover programas` e aperte Enter. 
 | O navegador diz que o arquivo não é baixado com frequência | É o mesmo aviso da falta de assinatura. Na lista de downloads, escolha **Manter**, se você baixou daqui. |
 | A pesquisa do Lyon Files não acha um arquivo | Em Início, ela usa a lista que o Windows faz dos seus arquivos. Num computador novo, essa lista leva algumas horas para ficar pronta. Você também pode entrar na pasta e pesquisar nela. |
 | *Extrair aqui* não aparece no Windows 11 | Clique com o botão direito e em *Mostrar mais opções*. |
-| Outro problema | Abra a aba [Issues](https://github.com/rickypablo2005/Lyon-Sland-Versoes/issues) desta página, clique em *New issue* e conte o que aconteceu. É preciso ter uma conta no GitHub, e o que você escrever fica público. |
+| **Lyon Sland:** a barra de tarefas não voltou depois de fechar | Abra o Lyon e feche pelo ícone dele, em **Fechar Lyon Sland**. Se não resolver, aperte Ctrl + Shift + Esc, ache *Windows Explorer* e clique em **Reiniciar**. |
+| **Lyon Sland:** a tecla Windows abre o menu antigo | Preferências › Tela e atalhos › Tela inicial, e ligue a tecla. Dentro de jogos em tela cheia o Lyon não interfere, de propósito. |
+| **Lyon Sland:** a busca acha programas, mas não arquivos | Ela usa a mesma lista do Windows explicada acima. |
+| **Lyon Sland:** Windows + W não mostra nenhum fundo | Instale o Wallpaper Engine pela Steam, abra-o uma vez e baixe ao menos um fundo na Oficina dele. |
+| **Lyon Sland:** o botão de limpar a memória diz *PCOptimizer indisponível* | Ele depende de um programa à parte, que não vem no instalador. O resto da aba funciona sem ele. |
+| Outro problema | No Lyon Sland, *Preferências › Diagnóstico* copia um resumo sem o seu nome nem as suas pastas. Abra a aba [Issues](https://github.com/rickypablo2005/Lyon-Sland-Versoes/issues) desta página, clique em *New issue* e conte o que aconteceu. É preciso ter uma conta no GitHub, e o que você escrever fica público. |
 
 ## Privacidade
 
 - O **Lyon Files** e o **Lyon Notes** não mandam nada para a internet.
-- O **Lyon Sland** consulta o clima no Open-Meteo, as letras das músicas no LRCLIB e as versões novas no GitHub.
+- O **Lyon Sland** não tem conta nem mede o que você faz. O nome, o aniversário e as preferências ficam no seu computador. Ele usa a internet para:
+  - **O clima:** o que você digita ao procurar a cidade e a posição dela vão para o Open-Meteo.
+  - **As letras:** o título, o artista, o álbum e a duração da música vão para o LRCLIB. Dá para desligar em Música e letras.
+  - **As versões novas:** consulta esta página no GitHub. Dá para desligar em Atualizações.
+  - **Separar a voz do cantor:** só se você ligar, baixa os arquivos necessários do GitHub e do PyPI. O som não sai do computador.
+  - **A cota do Codex:** só se você usa o Codex, pergunta ao programa dele quanto resta.
+  - **Pesquisar na web:** abre o seu navegador, só quando você escolhe um site na tela inicial.
+- Os avisos do **WhatsApp** vêm ligados. O Lyon lê, no próprio computador, as notificações que o WhatsApp Desktop já mostra no Windows, com o nome e a prévia da mensagem. Nada disso é enviado. Para desligar: Preferências › WhatsApp.
 
 ## Conferir o download
 
@@ -143,4 +234,6 @@ Este passo é opcional. Ele mostra se o arquivo que você baixou é igual ao pub
 
 ## Licenças
 
-As licenças das bibliotecas do LyonZip e da fonte do Lyon Notes são instaladas junto com cada programa.
+As licenças das bibliotecas do LyonZip e da fonte do Lyon Notes são instaladas junto com cada programa. No Lyon Sland, os créditos e as licenças ficam na pasta `creditos`, dentro da pasta do programa.
+
+O Lyon Sland é para uso pessoal.
