@@ -207,13 +207,13 @@ Em doze datas, e também no Natal e no Ano-Novo, a ilha mostra uma cena curta, c
 ## Atualizar
 
 - **Lyon Files e Lyon Notes:** baixe o instalador mais novo e instale por cima. Os seus favoritos e as suas notas continuam lá.
-- **Lyon Sland:** ele procura versões novas sozinho e avisa na ilha um dia depois de elas saírem. Para ver na hora: **Preferências › Atualizações › Procurar agora**. As suas preferências continuam.
+- **Lyon Sland:** ele procura versões novas sozinho e avisa na ilha um dia depois de elas saírem. Para ver na hora: **Preferências › Atualizações › Procurar agora**. As suas preferências continuam. Se você usa a **Aura** nas janelas de administrador, o Windows pode pedir a sua permissão uma vez: clique em **Sim**.
 
 ## Desinstalar
 
 Aperte a tecla Windows, digite `Adicionar ou remover programas` e aperte Enter. Ache o programa na lista, clique nele e em **Desinstalar**. Os seus arquivos não são apagados.
 
-No Lyon Sland, feche antes pelo ícone dele perto do relógio, em **Fechar Lyon Sland**, para a barra de tarefas voltar.
+No Lyon Sland, feche antes pelo ícone dele perto do relógio, em **Fechar Lyon Sland**, para a barra de tarefas voltar. Quem usa a Aura nas janelas de administrador vê um pedido de permissão do Windows, para tirar também essa parte.
 
 ## Quando algo não funciona
 
@@ -222,6 +222,7 @@ No Lyon Sland, feche antes pelo ícone dele perto do relógio, em **Fechar Lyon 
 | O programa não abre, ou o instalador diz que falta o WebView2 | Baixe o *Evergreen Bootstrapper* em <https://developer.microsoft.com/microsoft-edge/webview2>, instale e tente de novo. |
 | O navegador diz que o arquivo não é baixado com frequência | É o mesmo aviso da falta de assinatura. Na lista de downloads, escolha **Manter**, se você baixou daqui. |
 | A pesquisa do Lyon Files não acha um arquivo | Em Início, ela usa a lista que o Windows faz dos seus arquivos. Num computador novo, essa lista leva algumas horas para ficar pronta. Você também pode entrar na pasta e pesquisar nela. |
+| O Lyon Files diz que *a leitura do .rar parou no meio* | O arquivo está danificado. Baixe-o de novo. |
 | *Extrair aqui* não aparece no Windows 11 | Clique com o botão direito e em *Mostrar mais opções*. |
 | **Lyon Sland:** a barra de tarefas não voltou depois de fechar | Abra o Lyon e feche pelo ícone dele, em **Fechar Lyon Sland**. Se não resolver, aperte Ctrl + Shift + Esc, ache *Windows Explorer* e clique em **Reiniciar**. |
 | **Lyon Sland:** a tecla Windows abre o menu antigo | Preferências › Tela e atalhos › Tela inicial, e ligue a tecla. Dentro de jogos em tela cheia o Lyon não interfere, de propósito. |
@@ -250,7 +251,7 @@ Este passo é opcional. Ele mostra se o arquivo que você baixou é igual ao pub
 2. Cole a linha abaixo, com o nome do seu arquivo, e aperte Enter:
 
    ```powershell
-   Get-FileHash .\Lyon-Files-0.8.1-instalador.exe
+   Get-FileHash .\Lyon-Files-0.8.3-instalador.exe
    ```
 
 3. Abra o arquivo `.sha256` com o Bloco de Notas. O código comprido deve ser igual ao que apareceu, sem contar maiúsculas e minúsculas.
