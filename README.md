@@ -31,7 +31,7 @@ Não é preciso criar conta, pagar nem ser administrador do computador.
 | Lyon Notes | `Lyon-Notes-`*versão*`-instalador.exe` |
 | Lyon Sland | `LyonSland-`*versão*`-instalador.exe` |
 
-Se um deles não estiver na página, ainda não foi publicado.
+Cada programa tem a versão dele, publicada em dias diferentes. Se não achar o que quer no alto da página, role para baixo. Quando o mesmo programa aparecer mais de uma vez, pegue o de número maior.
 
 O arquivo de mesmo nome que termina em `.sha256` é opcional. Ele serve para [conferir se o download veio inteiro](#conferir-o-download).
 
@@ -90,9 +90,21 @@ Quem faz isso é o **LyonZip**, que vem junto. Ele também aparece no botão dir
 3. Aperte **Ctrl + S** para salvar. Na primeira vez, escolha o nome e a pasta.
 4. Se o computador desligar antes de salvar, abra o Lyon Notes de novo: ele tenta recuperar o que você escreveu. Mesmo assim, salve o que for importante.
 
-Para abrir um texto direto da pasta, use o botão direito › **Abrir com** › **Lyon Notes**. O instalador não muda o programa que já abre os seus arquivos.
+Para abrir um texto direto da pasta, arraste o arquivo para a janela do Lyon Notes ou use o botão direito › **Abrir com** › **Lyon Notes**. O instalador não muda o programa que já abre os seus arquivos.
 
 Arquivos `.md` (Markdown, um jeito simples de marcar títulos e listas num texto) têm três botões no alto: só ler, só escrever ou os dois lado a lado.
+
+### Teclas úteis
+
+| Teclas | O que fazem |
+| --- | --- |
+| Ctrl + F | Procurar no texto |
+| F3 | Ir para o próximo resultado (Shift + F3 volta) |
+| Ctrl + H | Procurar e substituir |
+| Ctrl + G | Ir para uma linha pelo número |
+| Ctrl + Shift + S | Salvar com outro nome. Se o nome já existir, ele pergunta antes de substituir |
+| Ctrl + sinal de mais, Ctrl + sinal de menos | Aumentar e diminuir a letra |
+| Ctrl + 0 | Voltar a letra ao tamanho normal |
 
 ## Lyon Sland: a ilha no topo da tela
 
