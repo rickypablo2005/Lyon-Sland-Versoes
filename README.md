@@ -98,7 +98,7 @@ Arquivos `.md` (Markdown, um jeito simples de marcar títulos e listas num texto
 
 ![A ilha do Lyon fechada, com uma música tocando, e aberta na aba Início](imagens/lyon-sland.png)
 
-Este guia vale da versão **1.0.103** em diante.
+Este guia vale da versão **1.0.106** em diante.
 
 | Parte | O que é |
 | --- | --- |
@@ -126,9 +126,20 @@ O Lyon aparece no topo da tela e quatro balões mostram o básico. **A barra de 
 - **Aperte a tecla Windows** para abrir a tela inicial. Digite o que procura e aperte Enter.
 - **Clique no ícone do Lyon perto do relógio** e escolha **Preferências** para mudar qualquer coisa. O ícone fica na seta da dock, junto dos outros ícones pequenos.
 
-### Fixar programas na dock
+### Escolher os programas da dock
 
-A dock começa só com o que está aberto. Para fixar um programa, use o Lyon Files: ache o programa ou o atalho dele, clique com o botão direito e escolha **Fixar na dock do Lyon**. Arraste os ícones para mudar a ordem. Para tirar, use **Tirar da dock do Lyon** no mesmo menu.
+![O menu de um programa da dock](imagens/lyon-sland-dock-menu.png)
+
+A dock começa só com o que está aberto.
+
+- **Fixar:** com o programa aberto, dê um clique rápido com o botão direito no ícone dele e escolha **Fixar na dock**. Ele fica ali mesmo depois de fechado.
+- **Trocar:** no mesmo menu, escolha **Trocar por outro app**, procure o novo e clique nele. Ele entra no mesmo lugar.
+- **Tirar:** escolha **Tirar da dock**.
+- **Mexer em vários de uma vez:** escolha **Arrumar a dock** e arraste os programas da lista para baixo. Em cima de um ícone, troca. Entre dois, entra ali.
+
+Cuidado: **segurar** o botão direito num ícone encerra o programa.
+
+O Lyon Files também fixa: clique com o botão direito num programa e escolha **Fixar na dock do Lyon**.
 
 ### Deixar do seu jeito
 
