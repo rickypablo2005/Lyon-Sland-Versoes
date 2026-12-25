@@ -110,7 +110,7 @@ Arquivos `.md` (Markdown, um jeito simples de marcar títulos e listas num texto
 
 ![A ilha do Lyon fechada, com uma música tocando, e aberta na aba Início](imagens/lyon-sland.png)
 
-Este guia vale da versão **1.0.106** em diante.
+Este guia vale da versão **1.0.111** em diante.
 
 | Parte | O que é |
 | --- | --- |
@@ -120,7 +120,7 @@ Este guia vale da versão **1.0.106** em diante.
 | **Configurações rápidas** | Abrem com Windows + A: rede, volume, brilho, tema, energia e as notificações. |
 | **Encaixe** | Opcional. Organiza as janelas lado a lado sozinho, sem uma cobrir a outra. |
 | **Aura** | Opcional. Desenha uma borda colorida em volta da janela que você está usando. |
-| **Wallpapers** | Opcional. Troca o fundo da tela com Windows + W. Precisa do Wallpaper Engine, um programa pago da Steam. |
+| **Wallpapers** | Troca o fundo da tela com Windows + W. Usa as suas imagens e também os fundos animados do Wallpaper Engine, um programa pago da Steam, se você tiver. |
 | **Agentes** | Opcional. Para quem programa com Claude Code, Codex, Copilot ou Antigravity: a ilha mostra quando eles terminam ou pedem permissão. |
 
 ### A primeira vez que você abre
@@ -152,6 +152,18 @@ A dock começa só com o que está aberto.
 Cuidado: **segurar** o botão direito num ícone encerra o programa.
 
 O Lyon Files também fixa: clique com o botão direito num programa e escolha **Fixar na dock do Lyon**.
+
+### Trocar o fundo da tela
+
+Aperte **Windows + W**. Os fundos aparecem em leque: escolha um e clique em **Aplicar**.
+
+Para usar as suas imagens (JPG, PNG, WebP ou BMP):
+
+- **Escolher no computador:** clique em **Imagens**, no alto, vá até o cartão com o sinal de mais e clique em **Escolher no PC**.
+- **Arrastar:** segure a imagem com o mouse, aperte Windows + W sem soltar e largue a imagem nesse cartão.
+- **Pela pasta:** ponha as imagens em *Imagens › Wallpapers*. Elas aparecem sozinhas. Se a pasta não existir, crie uma com esse nome.
+
+O Lyon guarda uma cópia nessa pasta, e o seu arquivo fica onde estava.
 
 ### Deixar do seu jeito
 
@@ -204,6 +216,8 @@ Em doze datas, e também no Natal e no Ano-Novo, a ilha mostra uma cena curta, c
 
 ![As cenas que a ilha mostra em doze datas do ano](imagens/lyon-sland-datas.png)
 
+As estações também aparecem: folhas caindo no outono, geada nas bordas da ilha no inverno e uma borboleta na cabeça do Lyon na primavera.
+
 ## Atualizar
 
 - **Lyon Files e Lyon Notes:** baixe o instalador mais novo e instale por cima. Os seus favoritos e as suas notas continuam lá.
@@ -227,7 +241,7 @@ No Lyon Sland, feche antes pelo ícone dele perto do relógio, em **Fechar Lyon 
 | **Lyon Sland:** a barra de tarefas não voltou depois de fechar | Abra o Lyon e feche pelo ícone dele, em **Fechar Lyon Sland**. Se não resolver, aperte Ctrl + Shift + Esc, ache *Windows Explorer* e clique em **Reiniciar**. |
 | **Lyon Sland:** a tecla Windows abre o menu antigo | Preferências › Tela e atalhos › Tela inicial, e ligue a tecla. Dentro de jogos em tela cheia o Lyon não interfere, de propósito. |
 | **Lyon Sland:** a busca acha programas, mas não arquivos | Ela usa a mesma lista do Windows explicada acima. |
-| **Lyon Sland:** Windows + W não mostra nenhum fundo | Instale o Wallpaper Engine pela Steam, abra-o uma vez e baixe ao menos um fundo na Oficina dele. |
+| **Lyon Sland:** Windows + W não mostra nenhum fundo | Adicione uma imagem sua, como explicado em [Trocar o fundo da tela](#trocar-o-fundo-da-tela). Para os fundos animados, instale o Wallpaper Engine pela Steam, abra-o uma vez e baixe ao menos um fundo na Oficina dele. |
 | **Lyon Sland:** o botão de limpar a memória diz *PCOptimizer indisponível* | Ele depende de um programa à parte, que não vem no instalador. O resto da aba funciona sem ele. |
 | Outro problema | No Lyon Sland, *Preferências › Diagnóstico* copia um resumo sem o seu nome nem as suas pastas. Abra a aba [Issues](https://github.com/rickypablo2005/Lyon-Sland-Versoes/issues) desta página, clique em *New issue* e conte o que aconteceu. É preciso ter uma conta no GitHub, e o que você escrever fica público. |
 
